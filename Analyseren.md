@@ -1,11 +1,9 @@
 # User story
 Ik heb gekozen voor de volgende user story:
 
-_"Als organisatie wil ik een overzicht van toegankelijkheidsverbeteringen kunnen bekijken, zodat ik een gevoel kan krijgen wat er moet gebeuren om mijn website/app toegankelijker te maken op het terrein van waarneembaarheid, robuustheid, begrijpelijkheid en bedienbaarheid"_
+_"Als bezoeker van de tool wil ik contactinformatie kunnen achterhalen over wie de eigenaar/maker van deze tool is."_
 
 # Start
-Vervoerregio Amsterdam kwam een briefing geven waarop wij vragen konden stellen over de opdracht. Dit project wordt individueel in groepen uitgevoerd. Dit betekent dat we allemaal een eigen versie van de opdracht maken, maar alle communicatie gaat via een persoon. Dit zorgt ervoor dat er niet te veel mailverkeer ontstaat. Alle groepen verzamelen vragen en sturen deze in 1 keer op. De leden van mijn groep zijn: Siem Postmus, Stefan van der Kort en Amir Amerian. 
+Vervoerregio Amsterdam heeft tijdens de afgelopen sprintreview, aan de hand van de behaalde resultaten, nieuwe user stories samengesteld voor ons om aan te werken. Ik heb er voor gekozen om een plek te maken waar contactinformatie te vinden is over wie de eigenaar van de tool is. 
 
-Na de briefing werd ons verzocht een debriefing te maken en op te sturen om er zeker van te zijn dat alle eisen/wensen correct zijn begrepen. Een dag later kregen wij een mail terug met bevestiging dat alles correct begrepen was. Nu kon ik gaan beginnen aan het ontwerpen van de tool en het maken van een basis layout.
-
-Het is de bedoeling dat ik een overzicht maak van toegankelijkheidsverbeteringen. Deze verbeteringen zijn volgens de WCAG regels. De tool moet er voor zorgen dat het makkelijker wordt om inzicht te krijgen in hoe een website te verbeteren voor betere toegankelijkheid.
+Naast de nieuwe user story zijn er ook een aantal dingen waar ik feedback op heb gekregen. Deze dingen zal ik ook aanpassen tijdens deze task. Het gaat hier om dingen als alt-tekst, contrast en andere toegankelijkheid gerelateerde onderdelen. Het is dan ook de bedoeling dat de tool zelf ook aan de AA rating voldoet. Hierbij volg ik de WCAG regels en a11y checklist.
