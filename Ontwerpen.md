@@ -13,6 +13,7 @@ Ik ben begonnen met het maken van een LoFi schets.
 
 ## HiFi
 Vervolgens heb ik een HiFi schets gemaakt van de LoFi schets.
+![Web 1920 – 1 (2)](https://user-images.githubusercontent.com/43402897/198741066-66a446c5-5901-40bd-8089-512231729be3.png)
 
 | <img src="https://user-images.githubusercontent.com/43402897/198740544-ac2c5764-c8d9-45c1-9dea-28cc372cd2d8.png" width="400"> |
 |:--:|
