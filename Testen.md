@@ -1,2 +1,2 @@
 ## Werkwijze
-Ik heb sinds ik bezig ben geweest met responsiveness de website laten testen door medestudenten. Ik heb hierbij gevraagd te testen met de 3 verschillende schermgroottes: Mobile, Tablet en Desktop. Zelf heb ik de website ook zorgvuldig getest. Hierbij heb ik vooral opgelet of alle tekst juist wordt weergegeven en er dus nergens tekst buiten beeld valt.
+Ik heb de website laten testen door medestudenten. Daarnaast is de website tijdens een sprintreview getest door de opdrachtgever. Ik heb hierbij gevraagd te testen met de 3 verschillende schermgroottes: Mobile, Tablet en Desktop. Zelf heb ik de website ook zorgvuldig getest op fouten. Hierbij heb ik vooral opgelet of alle tekst juist wordt weergegeven en er dus nergens tekst buiten beeld valt.
