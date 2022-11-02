@@ -10,5 +10,6 @@ Het is de bedoeling dat de toegankelijkheid van de tool een minimale rating van 
 Ik heb gebruik gemaakt van de Lighthouse tool in de developer tools van Chrome. Hier heeft de tool een 100% score gehaald op de standaard voorwaarden (Denk aan aria-labels, alt tekst bij afbeeldingen en contrast). 
 
 Verder heb ik nog een aantal handmatige tests gedaan waar ik volgens Lighthouse naar zou moeten kijken.
-* Tab volgorde :
-* Keyboard compatibility : 
+
+* Tab volgorde : Ik kan door de tool heen navigeren met tab, spatie/enter.
+* HTML5 Landmarks : Ik maak gebruik van `<main>`, `<nav>`, `<article>` en `<section>` voor verbeterde keyboard navigatie op toegankelijkheidstools. 
